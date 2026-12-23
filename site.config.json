@@ -24,6 +24,7 @@
     "residentTerm": "県民",
     "taxName": "県税",
     "bondName": "県債",
+    "bondToGeneralLabel": "調整債",
     "prefGrantName": "",
     "code": "400009",
     "prefCode": "40",

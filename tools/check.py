@@ -405,6 +405,9 @@ def number_errors(muni, pop):
         v = muni.get(k)
         if v is not None and (not is_int(v) or v < 0):
             errs.append(f'site.config.json: municipality.{k} は 0 以上の整数（千円）で書いてください（{v!r}）')
+    v = muni.get('bondToGeneralLabel')
+    if v is not None and not isinstance(v, str):
+        errs.append(f'site.config.json: municipality.bondToGeneralLabel は "調整債" のような文字列で書いてください（{v!r}）')
     if not isinstance(pop, list) or not pop or not isinstance(pop[0], dict):
         errs.append('population.json: 人口の行がありません')
     else:

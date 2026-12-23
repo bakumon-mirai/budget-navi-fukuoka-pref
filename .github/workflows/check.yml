@@ -54,33 +54,39 @@ jobs:
           try:
               with sync_playwright() as p:
                   browser = p.chromium.launch(executable_path=chrome, args=['--no-sandbox'])
-                  page = browser.new_page(viewport={'width': 1280, 'height': 900})
-                  page.on('pageerror', lambda e: page_errors.append(str(e)))
-                  page.on('console', lambda m: console_errors.append(m.text) if m.type == 'error' and 'fonts.googleapis.com' not in m.text and 'fonts.gstatic.com' not in m.text else None)
-                  page.goto(f'http://127.0.0.1:{port}/', wait_until='domcontentloaded')
-                  page.wait_for_timeout(400)
 
-                  def check_tab(label):
+                  def check_tab(page, label, width):
                       txt = page.inner_text('body')
                       if '表示できませんでした' in txt:
                           text_errors.append(f'{label}: 「表示できませんでした」を検出')
                       m = re.search(r'\b(NaN|undefined)\b', txt)
                       if m:
                           text_errors.append(f'{label}: {m.group(1)} を検出')
+                      over = page.evaluate('document.documentElement.scrollWidth') - width
+                      if over > 1:
+                          text_errors.append(f'{label}: ページが横に {over}px はみ出しています')
 
-                  check_tab('initial')
-                  # まず予算モード内のサブタブ（お金の流れ・前年度との違い・事業一覧・補助金）を確認
-                  for btn in page.locator('button.km-subtab[data-tab]:visible').all():
-                      tab = btn.get_attribute('data-tab')
-                      btn.click()
-                      page.wait_for_timeout(150)
-                      check_tab(f'subtab:{tab}')
-                  # 続いてメインタブ（わたしの税金・近隣・似た自治体・基金と財政・説明と出典）を確認
-                  for btn in page.locator('button.km-tab[data-tab]:visible').all():
-                      tab = btn.get_attribute('data-tab')
-                      btn.click()
-                      page.wait_for_timeout(150)
-                      check_tab(f'tab:{tab}')
+                  # PC 幅とスマホ幅の両方で全タブを確認
+                  for width, height in ((1280, 900), (390, 844)):
+                      page = browser.new_page(viewport={'width': width, 'height': height})
+                      page.on('pageerror', lambda e: page_errors.append(str(e)))
+                      page.on('console', lambda m: console_errors.append(m.text) if m.type == 'error' and 'fonts.googleapis.com' not in m.text and 'fonts.gstatic.com' not in m.text else None)
+                      page.goto(f'http://127.0.0.1:{port}/', wait_until='domcontentloaded')
+                      page.wait_for_timeout(400)
+                      check_tab(page, f'{width}px initial', width)
+                      # まず予算モード内のサブタブ（お金の流れ・前年度との違い・事業一覧・補助金）を確認
+                      for btn in page.locator('button.km-subtab[data-tab]:visible').all():
+                          tab = btn.get_attribute('data-tab')
+                          btn.click()
+                          page.wait_for_timeout(150)
+                          check_tab(page, f'{width}px subtab:{tab}', width)
+                      # 続いてメインタブ（わたしの税金・近隣・似た自治体・基金と財政・説明と出典）を確認
+                      for btn in page.locator('button.km-tab[data-tab]:visible').all():
+                          tab = btn.get_attribute('data-tab')
+                          btn.click()
+                          page.wait_for_timeout(150)
+                          check_tab(page, f'{width}px tab:{tab}', width)
+                      page.close()
                   browser.close()
           finally:
               httpd.shutdown()

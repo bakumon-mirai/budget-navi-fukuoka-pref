@@ -207,6 +207,11 @@ class CheckTest(unittest.TestCase):
         for text in ('municipality.budgetTotalThousand', 'municipality.taxToOtherThousand', 'population.json 1行目'):
             self.assert_ng(result, text)
 
+    def test_bond_label_type(self):
+        self.make_real()
+        self.cfg(lambda c: c['municipality'].update(bondToGeneralLabel=['調整債']))
+        self.assert_ng(self.release(), 'municipality.bondToGeneralLabel')
+
     def test_build_stops_without_robots_tag(self):
         p = self.dir / 'index.html'
         p.write_text(p.read_text(encoding='utf-8').replace('<meta name="robots"', '<meta name="removed"'), encoding='utf-8')

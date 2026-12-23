@@ -1,161 +1,177 @@
 {
-  "isSample": true,
+  "isSample": false,
   "projectsMode": "all",
+  "projectsLead": "福岡県の令和8年度予算に関する説明書の「目」単位（全232件）をすべて載せています。すべて足すと一般会計の総額（2兆3,000.3億円）と一致します。今年度0円の6件は、前年度にだけ予算があった目です。ページは説明書（議案その1）PDF のページ番号です。",
   "site": {
-    "name": "まるっと予算ナビ＠サンプル市",
-    "shortName": "サンプル市の予算",
-    "badge": "サンプル",
-    "description": "サンプル市の令和8年度一般会計当初予算（300.0億円）が、どこから入り何に使われるかを図で見られる非公式ページ。近隣の市町や全国の似た市との決算の比較も。",
-    "ogDescription": "サンプル市の公開資料をもとに作成した非公式ページです（テンプレート用サンプルデータ）。",
-    "url": "https://example.github.io/local-budget-navi/",
-    "ogImage": "https://example.github.io/local-budget-navi/og.png",
-    "repoUrl": "https://github.com/bakumon-mirai/local-budget-navi",
-    "issuesUrl": "https://github.com/bakumon-mirai/local-budget-navi/issues",
-    "iconEmoji": "📊"
+    "name": "まるっと予算ナビ＠福岡県",
+    "shortName": "福岡県の予算",
+    "badge": "福岡県版",
+    "description": "福岡県の令和8年度一般会計当初予算（2兆3,000.3億円）が、どこから入り何に使われるかを図で見られる非公式ページ。隣り合う県や全国47都道府県との決算比較も。",
+    "ogDescription": "福岡県の令和8年度一般会計当初予算と総務省の都道府県決算統計を可視化した非公式ページです。",
+    "url": "https://bakumon-mirai.github.io/budget-navi-fukuoka-pref/",
+    "ogImage": "https://bakumon-mirai.github.io/budget-navi-fukuoka-pref/og.png",
+    "repoUrl": "https://github.com/bakumon-mirai/budget-navi-fukuoka-pref",
+    "issuesUrl": "https://github.com/bakumon-mirai/budget-navi-fukuoka-pref/issues",
+    "iconEmoji": "🌸"
   },
   "municipality": {
-    "name": "サンプル市",
-    "shortName": "サンプル",
-    "prefecture": "サンプル県",
+    "name": "福岡県",
+    "shortName": "福岡",
+    "prefecture": "福岡県",
     "prefectureShort": "県",
-    "type": "市",
-    "category": "city",
-    "residentTerm": "市民",
-    "taxName": "市税",
-    "bondName": "市債",
-    "prefGrantName": "県支出金",
-    "code": "992011",
-    "prefCode": "99",
+    "type": "県",
+    "category": "prefecture",
+    "residentTerm": "県民",
+    "taxName": "県税",
+    "bondName": "県債",
+    "prefGrantName": "",
+    "code": "400009",
+    "prefCode": "40",
     "fiscalYear": "令和8年度",
     "fiscalYearShort": "R8",
     "prevFiscalYear": "令和7年度",
     "prevFiscalYearShort": "R7",
-    "budgetSourceLabel": "サンプル市「令和8年度一般会計当初予算書」（架空サンプル）",
-    "budgetTotalThousand": 30000000,
-    "prevBudgetTotalThousand": 28500000,
+    "budgetSourceLabel": "福岡県「令和8年度予算に関する説明書（議案その1）」",
+    "budgetTotalThousand": 2300027028,
+    "prevBudgetTotalThousand": 2187782708,
     "taxToOtherThousand": 0,
     "koufukinToKenkokuThousand": 0
   },
   "operator": {
-    "name": "運営者名（site.config.json で書き換えてください）",
+    "name": "バクモン",
     "disclosure": "",
-    "disclaimer": "このページはサンプル市の公式サイトではありません。数字は当初予算（年度はじめの計画）であり、年度途中の補正予算や決算とは異なります。汎用テンプレートの動作確認用に作成した架空のサンプルデータです。実際の自治体版を公開する際は、必ず自地域の公開資料と運営者情報に差し替えてください。"
+    "disclaimer": "このページは福岡県の公式サイトではありません（非公式）。数字は令和8年度当初予算（年度はじめの計画）であり、年度途中の補正予算や決算とは異なります。公式情報は福岡県ホームページでご確認ください。"
   },
   "theme": {
-    "primary": "#2f6f8f",
-    "primaryAccent": "#1e526d",
-    "gradientStart": "#8ecae6",
-    "gradientEnd": "#cde7f0",
-    "bgStart": "#edf5f9",
-    "bgEnd": "#f4f7f2",
+    "primary": "#4338ca",
+    "primaryAccent": "#3730a3",
+    "gradientStart": "#a5b4fc",
+    "gradientEnd": "#e0e7ff",
+    "bgStart": "#eef2ff",
+    "bgEnd": "#f8fafc",
     "highlight": "#fde68a",
     "danger": "#dc2626",
-    "c0": "#1d4e89",
-    "c1": "#2a9d8f",
+    "c0": "#1e40af",
+    "c1": "#0f766e",
     "c2": "#b45309",
-    "c3": "#8b95a5",
-    "rowHighlight": "#eef5f9"
+    "c3": "#64748b",
+    "rowHighlight": "#e0e7ff"
   },
   "features": {
-    "hojo": true,
+    "hojo": false,
     "zeikin": true,
     "kinrin": true,
     "ruiji": true,
     "kikin": true,
     "kenCompare": true,
     "choki": true,
-    "gikai": true,
-    "prevKessan": true
+    "gikai": false,
+    "prevKessan": false
   },
   "compare": {
     "years": ["R2", "R3", "R4", "R5", "R6"],
-    "kinrinTitle": "近隣の市町と比べる",
-    "kinrinLead": "近隣の4市町と、サンプル市の決算を並べました。予算（計画）ではなく、実際に使った額（決算）の比較です。",
-    "kinrinDisclaimer": "町は市とは人口規模や国の区分が異なります。産業構造や広域連携の違いによって1人あたりの金額は大きく変わります。",
-    "kinrinWho": "比べた4市町",
+    "kinrinTitle": "近隣の県と比べる",
+    "kinrinLead": "福岡県と隣り合う佐賀県・熊本県・大分県と、関門海峡をはさむ山口県の4県の決算を並べました。予算（計画）ではなく、実際に使った額（決算）の比較です。",
+    "kinrinDisclaimer": "人口規模や政令指定都市の有無によって、県が担う業務や1人あたりの金額は変わります。",
+    "kinrinWho": "比べた4県",
     "kinrinCodes": {
-      "992029": "あおば市",
-      "992037": "みどり市",
-      "993017": "さくら町",
-      "993025": "わかば町"
+      "410004": "佐賀県",
+      "430005": "熊本県",
+      "440001": "大分県",
+      "350001": "山口県"
     },
-    "ruijiTitle": "似た市と比べる",
-    "ruijiTabLabel": "似た市と比べる",
-    "ruijiLead": "人口・面積・産業の形・財政の強さがサンプル市に近い全国の3市と、決算を並べました。予算（計画）ではなく、実際に使った額（決算）の比較です。",
-    "ruijiWho": "比べた3市",
-    "ruijiGroup": "都市Ⅰ－２",
-    "ruijiGroupDesc": "人口5万人未満で、第2次・第3次産業の割合が一定以上の市",
+    "ruijiTitle": "似た都道府県と比べる",
+    "ruijiTabLabel": "似た都道府県と比べる",
+    "ruijiLead": "財政力指数のグループが同じで、政令指定都市を抱える4府県と、福岡県の決算を並べました。予算（計画）ではなく、実際に使った額（決算）の比較です。",
+    "ruijiWho": "比べた4府県",
+    "ruijiGroup": "B2",
+    "ruijiGroupDesc": "総務省「都道府県財政指数表」で福岡県と同じB2グループの都道府県",
     "ruijiCodes": {
-      "982011": "ひかり市",
-      "972011": "みなと市",
-      "962011": "やまびこ市"
+      "280003": "兵庫県",
+      "220001": "静岡県",
+      "340006": "広島県",
+      "260002": "京都府"
     },
     "ruijiCriteria": [
-      "人口規模が近い（おおむね4万〜6万人）",
-      "面積と人口密度が近い",
-      "財政力指数と人口の推移が近い"
+      "総務省「都道府県財政指数表」で同じB2グループに属すること",
+      "政令指定都市を抱え、県と政令指定都市の役割分担が似ていること",
+      "上の2つに当てはまる府県のうち、人口の多い順に4つ"
     ],
-    "ruijiNote": "比較先の選定手順と候補一覧は docs/hikaku.md に記録しています。点線の「中央値」は同じ類似団体区分の自治体から算出した独自計算の参考値です（総務省の公表値ではありません）。",
-    "kenTitle": "サンプル県の市で並べる",
-    "kenNote": "市だけで並べました（町村・特別区は入れていません）。指標を選ぶと、大きい順に並び替わります。",
+    "ruijiNote": "比較先の選定理由は docs/hikaku.md に記録しています。点線の「中央値」はB2グループの都道府県から算出した独自計算の参考値です（総務省の公表値ではありません）。",
+    "kenTitle": "全国47都道府県で並べる",
+    "kenNote": "全国47都道府県で並べました。指標を選ぶと、大きい順に並び替わります。",
     "kenExpectedCount": null,
-    "hikakuDocUrl": "https://github.com/bakumon-mirai/local-budget-navi/blob/main/docs/hikaku.md"
+    "hikakuDocUrl": "https://github.com/bakumon-mirai/budget-navi-fukuoka-pref/blob/main/docs/hikaku.md"
   },
   "kikin": {
-    "reserveProjectName": "財政調整基金積立金",
+    "reserveProjectName": "",
     "joshoNote": "残高の増減には、決算状況調の「積み立て」のほかに、前年度の決算剰余金の半分以上を積み立てる決まり（地方自治法233条の2・地方財政法7条）による積み立てが含まれます。"
   },
   "hojo": {
-    "methodNote": "令和8年度当初予算書の説明欄から、主な補助金・助成金・交付金を抜き出しました。金額は当初予算（年度はじめの計画）で、実際に使った額ではありません。"
+    "methodNote": ""
   },
   "gikai": {
-    "label": "サンプル市議会 会議録検索システム",
+    "label": "",
     "url": "",
-    "sinceYear": 2023,
-    "sinceLabel": "R5〜",
+    "sinceYear": "",
+    "sinceLabel": "",
     "minuteUrlTemplate": "",
-    "methodNote": "会議録検索システムで事業名を含む発言を機械的に集計した件数と最近の発言です。検索仕様により目安としてご覧ください。"
+    "methodNote": ""
   },
   "tax": {
-    "taxName": "市民税",
-    "prefTaxName": "県民税",
+    "taxName": "県民税",
+    "prefTaxName": "市町村民税",
     "incomeYearLabel": "令和7年",
-    "rate": 0.06,
-    "adjustmentRate": 0.03,
-    "perCapita": 3000,
+    "rate": 0.04,
+    "adjustmentRate": 0.02,
+    "designatedCityRate": 0.02,
+    "designatedCityAdjustmentRate": 0.01,
+    "designatedCityLabel": "福岡市・北九州市にお住まい",
+    "perCapita": 1500,
+    "kyuchi": 1,
     "wariBase": 350000,
     "wariAdd": 320000,
-    "kyuchi": 3,
     "kyuyoMinDeduction": 650000,
     "kyuyoMinThreshold": 1900000,
     "kisoDeduction": 430000,
     "spouseIncomeLimitMan": 123,
-    "sourceNote": "一般市（3級地）の標準税率（所得割6％・調整控除3％・均等割3,000円）を例にしています。政令指定都市は所得割8％・調整控除4％、級地（1級地〜3級地）によって非課税基準が異なります。"
+    "sourceNote": "福岡県の個人県民税は所得割4％（福岡市・北九州市在住は2％）・調整控除2％（同1％）・均等割1,500円（標準1,000円＋福岡県の森林環境税500円）で計算しています。市町村民税と、国税の森林環境税（1,000円）は含みません。"
   },
   "sources": [
     {
       "role": "budget",
-      "label": "令和8年度一般会計当初予算書（サンプル市・架空サンプル）",
-      "url": "",
-      "note": "歳入・歳出の款・項、事業一覧、補助金の出典（自地域の公式ページ URL に差し替えてください）"
+      "label": "令和8年度予算に関する説明書（議案その1）（福岡県）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/yosanngiann.html",
+      "note": "一般会計の歳入・歳出の款・項・目、財源内訳、繰入金の内訳の出典。原本はスキャン画像の PDF のため、複数の文字認識の結果を突き合わせ、合計と差額の検算で確かめた数字を使っています"
     },
     {
-      "feature": "prevKessan",
-      "label": "令和7年度一般会計当初予算書・成果説明書（サンプル市・架空サンプル）",
-      "url": "",
-      "note": "事業一覧の前年度当初予算・決算の出典"
+      "label": "福岡県の人口と世帯（推計）（福岡県）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/fukuokakennojinkoutosetai.html",
+      "note": "1人あたり金額の算出に使用した令和8年11月1日現在の推計人口（5,070,971人）"
+    },
+    {
+      "feature": "zeikin",
+      "label": "福岡県森林環境税条例（福岡県）",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/keepforest-zeijyourei.html",
+      "note": "個人県民税の均等割に加算される500円の確認に使用"
+    },
+    {
+      "feature": "zeikin",
+      "label": "個人市民税 所得割の税率、税額控除額（福岡市）",
+      "url": "https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/kojinshiminkenminzei/004.html",
+      "note": "政令指定都市に住む人の県民税の所得割（2％）の確認に使用"
     },
     {
       "feature": ["kinrin", "ruiji", "kikin"],
-      "label": "市町村別決算状況調（総務省）",
-      "url": "https://www.soumu.go.jp/iken/kessan_jokyo_2.html",
-      "note": "令和2〜6年度の都市別・町村別（概況・歳入・目的別歳出・性質別歳出・地方債現在高等）"
+      "label": "都道府県決算状況調（総務省）",
+      "url": "https://www.soumu.go.jp/iken/zaisei/r06_todohuken.html",
+      "note": "令和2〜6年度の47都道府県の決算状況・歳入・歳出・基金・地方債現在高"
     },
     {
       "feature": ["ruiji", "kikin"],
-      "label": "令和6年度 類似団体別市町村財政指数表（総務省）",
-      "url": "https://www.soumu.go.jp/iken/ruiji/ruijiR06.html",
-      "note": "類似団体区分と、平均の計算に使った団体"
+      "label": "令和6年度 都道府県財政指数表（総務省）",
+      "url": "https://www.soumu.go.jp/iken/ruiji/todohuken_r06.html",
+      "note": "都道府県のグループ（B1〜F）、人口・面積・産業構造の算出に使用"
     },
     {
       "feature": ["kinrin", "ruiji"],
@@ -164,23 +180,32 @@
       "note": "比較表の高齢化率（65歳以上の割合）の算出に使用"
     },
     {
-      "feature": ["kinrin", "ruiji", "kikin"],
-      "label": "市町村決算カード（総務省）",
-      "url": "https://www.soumu.go.jp/iken/zaisei/card.html",
-      "note": "検算で決算状況調の値と突き合わせるのに使用"
-    },
-    {
       "feature": "kikin",
       "label": "早期健全化基準と財政再生基準（総務省）",
       "url": "https://www.soumu.go.jp/iken/zaisei/kenzenka/index3.html",
-      "note": "「基金と財政」の健全化判断比率の基準"
+      "note": "都道府県の健全化判断比率の基準"
     }
   ],
-  "kanDescriptions": {},
+  "kanDescriptions": {
+    "保健費": "後期高齢者医療・介護保険・国民健康保険の県負担、医療の確保、健康づくり、感染症対策など。",
+    "生活労働費": "子育て支援、障がい者福祉、生活保護、職業訓練、雇用対策など。",
+    "県土整備費": "道路・橋、河川・海岸、港湾、公園、下水道、県営住宅など。",
+    "商工費": "中小企業への融資、企業立地、観光振興など。融資に使ったお金は、返済されると「諸収入」に戻ります。",
+    "諸支出金": "県に入った地方消費税などを、市町村へ交付したり他の都道府県と清算したりするお金です。"
+  },
+  "kanShortDescriptions": {
+    "保健費": "医療・介護・健康づくり",
+    "生活労働費": "子育て・福祉・雇用",
+    "県土整備費": "道路・河川・港湾・住宅",
+    "商工費": "中小企業の融資・観光",
+    "諸支出金": "市町村への交付金・清算金"
+  },
   "projectNotes": {
-    "中央小学校長寿命化改修事業": [
-      { "b": "サンプル注記：" },
-      "複数年度にわたる学校改修工事のため、前年度から予算が増えています。実運用では議会答弁や成果説明書へのリンクをここに追記できます。"
+    "商業総務費": [
+      "2,170.2億円のうち2,147.9億円は、中小企業振興資金融資費です。"
+    ],
+    "保健体育総務費": [
+      "令和8年度は「公立学校給食運営費」が159.4億円あり、目の総額（163.9億円）の大部分を占めます。前年度の総額は9.2億円でした。"
     ]
   },
   "credits": {
